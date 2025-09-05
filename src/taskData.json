@@ -1,0 +1,29 @@
+{
+    "todoItems": [
+        {
+            "id": "a2f84580-b071-11ec-b909-0242ac120002",
+            "title": "FIX CSS",
+            "description": "Homepage footer uses an inline style - should use a class"
+        }
+    ],
+    "doneItems": [
+        {
+            "id": "a2f84580-b071-11ec-b909-0242ac120002",
+            "title": "FIX CSS",
+            "description": "Homepage footer uses an inline style - should use a class"
+        }
+    ],
+    "inProgressItems": [
+        {
+            "id": "b0f397ea-b071-11ec-b909-0242ac120002",
+            "title": "Extend hotels API",
+            "description": "Add \"petsAllowed\" flag to the JSON response",
+            "assignedUser": "a9f39c40-b073-11ec-b909-0242ac120002"
+        },
+        {
+            "id": "b420684e-b071-11ec-b909-0242ac120002",
+            "title": "Performance issues",
+            "description": "Requesting available apartments is not taking too long"
+        }
+    ]
+}
